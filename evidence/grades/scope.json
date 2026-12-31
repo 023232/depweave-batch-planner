@@ -1,0 +1,1 @@
+{"accepted":false,"blockers":["scope:changed-Cargo.toml","score:below-threshold"],"groups":{"code_quality":{"functional":{},"maximum":60,"performance":{},"points":0},"conventions":{"maximum":10,"points":0},"modification_scope":{"maximum":10,"points":0},"test_quality":{"detected":0,"maximum":20,"points":0}},"score":0}

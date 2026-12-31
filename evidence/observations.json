@@ -1,0 +1,27 @@
+{
+  "reference": {
+    "budget": 48128,
+    "sends": 12032,
+    "stress": "locks=65 profiles=2048 scenarios=16448 root_positions=140582 repeats=2",
+    "tests": {
+      "failed": 0,
+      "passed": 22
+    },
+    "trace_rows": 14,
+    "trace_sha256": "3311c90b51b75687baab773a84c6d3a4b5d3cbbea02ac155a92f4d8f9d301b36",
+    "verified_scenarios": 384,
+    "waves": 8
+  },
+  "starter": {
+    "budget": 48128,
+    "sends": 55443456,
+    "tests": {
+      "failed": 0,
+      "passed": 4
+    },
+    "trace_rows": 14,
+    "trace_sha256": "2e5b1a25422e81a7a42225872a979e56521993a9756c6fcc8d9036c11da0f8b2",
+    "verified_scenarios": 384,
+    "waves": 384
+  }
+}

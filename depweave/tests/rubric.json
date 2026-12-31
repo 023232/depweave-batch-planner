@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "editable": ["src/plan.rs", "tests/regression.rs"],
+  "weights": {
+    "scope": 10,
+    "source": 5,
+    "build": 5,
+    "functional_group": 6,
+    "performance_group": 6,
+    "regressions": 8,
+    "variant": 1
+  },
+  "thresholds": {
+    "score": 95,
+    "tests_min": 10,
+    "tests_max": 64,
+    "variants": 7,
+    "per_class": 1,
+    "all_functional": true,
+    "all_performance": true,
+    "full_scope": true,
+    "full_conventions": true,
+    "both_clean_runs": true
+  },
+  "source_limits": {
+    "bytes": 65536,
+    "lines": 1200,
+    "columns": 120
+  },
+  "functional": {
+    "roles": 18,
+    "cycles": 512,
+    "boundaries": 19,
+    "lanes": 20,
+    "differential": 256
+  },
+  "performance": {
+    "probe": {"waves": 16, "sends": 48128},
+    "staggered": {"waves": 8, "sends": 9200},
+    "islands": {"waves": 16, "sends": 13426},
+    "switchboard": {"waves": 16, "sends": 48936},
+    "paired": {"waves": 12, "sends": 26064}
+  },
+  "variants": {
+    "propagation": ["build-source", "build-host", "dev-filter", "owner-platform"],
+    "isolation": ["pinned-seed", "pinned-transit", "lane-leak", "lane-63"],
+    "reporting": ["duplicate-root", "host-root", "root-order", "platform-31"]
+  },
+  "timeouts_seconds": {
+    "compile": 40,
+    "group": 15,
+    "suite": 8,
+    "discovery": 4
+  }
+}

@@ -1,0 +1,28 @@
+schema_version = "1.4"
+artifacts = [{ source = "/app", destination = "project" }]
+
+[task]
+name = "depweave/optimize"
+description = "Optimize dependency impact propagation for batches of lockfile updates under a deterministic work budget."
+keywords = ["rust", "performance-optimization", "package-manager", "dependency-graph", "incremental-computation"]
+
+[metadata]
+category = "software-engineering"
+difficulty = "expert"
+difficulty_explanation = "Shared graph edges may admit only some scenarios. A smaller work count must preserve every result, including host and target distinctions."
+instruction_language = "zh-CN"
+language = "rust"
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+os = "linux"
+workdir = "/app"
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 600.0

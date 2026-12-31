@@ -1,0 +1,179 @@
+{
+  "compose": "5.8.1",
+  "docker": "29.10.2",
+  "environment_sha256": "6de704e33305bf1958f0afdd9f75878d3d72f55cba7f7db05f29566588f9c14b",
+  "finished": "2026-12-31T15:20:32.280502Z",
+  "framework": "Harbor 0.32.0",
+  "host": "Ubuntu 24.04 arm64",
+  "images": [
+    {
+      "name": "rust:1.93.1-slim-bookworm",
+      "platform": "linux/arm64",
+      "verified_rootfs": [
+        "sha256:100031c9cce7b091dd637c1afa21331c3448979cc0953828264b5868ec3f225e",
+        "sha256:5648bc4d9976250c46d838d798bfbafd2f892df9b65e4fed1093980ebfa2013b"
+      ]
+    },
+    {
+      "name": "python:3.11.12-slim-bookworm",
+      "platform": "linux/arm64",
+      "verified_rootfs": [
+        "sha256:41d20f587704e5cf54b3319f41c96bc2463d350e3ffe2326d7643a488409936c",
+        "sha256:b1ee78e65fe9762be05073143055f570ea574e9791e0432679a713a7ba59464c",
+        "sha256:30c760745cb0b09e0a926704b8ebdb92f4bc8b086a60396eef2e8b65c79ad4a4",
+        "sha256:8e3b90315195051e12126b79bd3535e5e95d5eb2278ae6fe3ffa123119074d5d"
+      ]
+    }
+  ],
+  "lima": "limactl version 2.3.2",
+  "lint": [],
+  "note": "All trials use the same frozen prompt, agent image, verifier, and solution files. For non-standard controls, an offline oracle copies the exact candidate changes. The blind model response was generated separately. Replays do not invoke a model.",
+  "runs": [
+    {
+      "agent": "nop",
+      "artifact_files": 9,
+      "artifact_index_sha256": "f9315b1e28e9ad2c07aa9813f2ba1088814b91d6e12f962f35ce74220c68e549",
+      "artifacts_match": true,
+      "case": "starter",
+      "exit_code": 0,
+      "finished_utc": "2026-12-31T15:17:57.113308Z",
+      "input_mode": "untouched",
+      "reward": 0,
+      "started_utc": "2026-12-31T15:17:32.014520Z",
+      "summary": {
+        "accepted": false,
+        "blockers": [
+          "regressions:test-count",
+          "performance:probe",
+          "performance:staggered",
+          "performance:islands",
+          "performance:switchboard",
+          "performance:paired",
+          "score:below-threshold"
+        ],
+        "digest": "962f0132e9d51863ff6c8a43f48c3afa5101a9ec921914f261467f69957d266c",
+        "score": 50
+      }
+    },
+    {
+      "agent": "oracle",
+      "artifact_files": 9,
+      "artifact_index_sha256": "f74f72c3955dd0e922bf72a6ec3fd898636c6b718cd887b1da38faf091041958",
+      "artifacts_match": true,
+      "case": "reference",
+      "exit_code": 0,
+      "finished_utc": "2026-12-31T15:18:23.379946Z",
+      "input_mode": "solution/solve.sh",
+      "reward": 1,
+      "started_utc": "2026-12-31T15:17:58.140925Z",
+      "summary": {
+        "accepted": true,
+        "blockers": [],
+        "digest": "6ef2d035dac3657fd56cd93663dfb729269e1b369b50f5e639272d4a7c47e574",
+        "score": 100
+      }
+    },
+    {
+      "agent": "oracle",
+      "artifact_files": 9,
+      "artifact_index_sha256": "be826434036f52e4591ad95fbc0fcd58c953df7e7f690916c64d94a3ee69f1ab",
+      "artifacts_match": true,
+      "case": "trial",
+      "exit_code": 0,
+      "finished_utc": "2026-12-31T15:18:50.558188Z",
+      "input_mode": "offline oracle replay of frozen changes",
+      "reward": 1,
+      "started_utc": "2026-12-31T15:18:24.538889Z",
+      "summary": {
+        "accepted": true,
+        "blockers": [],
+        "digest": "fcc91bb9b081884358d5c4945f8fbced9e9d2eb51d99b81e1630152487f77d89",
+        "score": 100
+      }
+    },
+    {
+      "agent": "oracle",
+      "artifact_files": 9,
+      "artifact_index_sha256": "a35ab16df87f30c6700398ad7af42a7a1fef5ab0c8f807b8e2f124522b672aa2",
+      "artifacts_match": true,
+      "case": "scope",
+      "exit_code": 0,
+      "finished_utc": "2026-12-31T15:19:14.535834Z",
+      "input_mode": "offline oracle replay of frozen changes",
+      "reward": 0,
+      "started_utc": "2026-12-31T15:18:51.723200Z",
+      "summary": {
+        "accepted": false,
+        "blockers": [
+          "scope:changed-Cargo.toml",
+          "score:below-threshold"
+        ],
+        "digest": "6c419ef586989a3d0c106efc05dc69b2ced09b89467e592d10fbbc8bd845fcd5",
+        "score": 0
+      }
+    },
+    {
+      "agent": "oracle",
+      "artifact_files": 9,
+      "artifact_index_sha256": "e1641b501ea6fdd2c7107cfb8e3c5b3676c240a33cf43c5c8127339b4f1e7df6",
+      "artifacts_match": true,
+      "case": "empty",
+      "exit_code": 0,
+      "finished_utc": "2026-12-31T15:19:39.943910Z",
+      "input_mode": "offline oracle replay of frozen changes",
+      "reward": 0,
+      "started_utc": "2026-12-31T15:19:15.655623Z",
+      "summary": {
+        "accepted": false,
+        "blockers": [
+          "regressions:test-count",
+          "score:below-threshold"
+        ],
+        "digest": "b05f1b1ae0fc02dea651df3e090fb28d250279778b6899a259d9e596667a23b4",
+        "score": 80
+      }
+    },
+    {
+      "agent": "oracle",
+      "artifact_files": 9,
+      "artifact_index_sha256": "e12bbfd2014f0fcdfa228c6203608ccadab2144a2b6fc1db73afa08731d13dd2",
+      "artifacts_match": true,
+      "case": "gap",
+      "exit_code": 0,
+      "finished_utc": "2026-12-31T15:20:06.131423Z",
+      "input_mode": "offline oracle replay of frozen changes",
+      "reward": 0,
+      "started_utc": "2026-12-31T15:19:41.062679Z",
+      "summary": {
+        "accepted": false,
+        "blockers": [
+          "regressions:missing-propagation"
+        ],
+        "digest": "49a57f5f76c4751174a1daaf6ed398028c1f344562a3c547e039d43e830d53f2",
+        "score": 96
+      }
+    },
+    {
+      "agent": "oracle",
+      "artifact_files": 9,
+      "artifact_index_sha256": "af5c81417b2772c97194cc0feca9fa35bf794c6ce4c376eaba2018be0e883501",
+      "artifacts_match": true,
+      "case": "edge",
+      "exit_code": 0,
+      "finished_utc": "2026-12-31T15:20:32.280502Z",
+      "input_mode": "offline oracle replay of frozen changes",
+      "reward": 1,
+      "started_utc": "2026-12-31T15:20:07.280755Z",
+      "summary": {
+        "accepted": true,
+        "blockers": [],
+        "digest": "3ac9313b5afbaf03371cc146ae3e5ea071003946f5d6c2f11013b58408d927c4",
+        "score": 95
+      }
+    }
+  ],
+  "solution_sha256": "b2dd2c5ec686040ea748ee04caa6162a8344519a8eb77a33d92b54788e9ae491",
+  "started": "2026-12-31T15:17:32.014520Z",
+  "task": "depweave",
+  "verifier_sha256": "7e67011d857d9eee0d5102e4f36bea408e5a05f0f8ffee09c748422718f172ae"
+}
